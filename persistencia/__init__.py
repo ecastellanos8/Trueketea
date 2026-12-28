@@ -1,1 +1,0 @@
-"""Paquete persistencia de Trueketea."""
